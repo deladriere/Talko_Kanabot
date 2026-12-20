@@ -36,27 +36,9 @@ Turn the encoder past bank 9 to reach U1 through U5. A flashing U followed by a 
 
 Open the [Kanabot romaji editor](https://deladriere.github.io/Talko_Kanabot/GUI/) in desktop Chrome or Edge. Connect Talko by USB, click **Connect Talko**, and select **Talko 2 Kanabot 1.0**. Choose a bank and slot, then type romaji such as `arigato`. The red display follows the editor’s selected bank. The editor shows the matching kana, and you can enter sounds with the kana keyboard.
 
-The editor opens with ten Japanese proverbs in **U1** and one in **U2 slot 1**. When you connect, a bank with saved phrases shows those phrases. An empty bank shows its starter examples if it has any. Select a proverb to see its Japanese text and English meaning. **Load examples** brings the proverbs back into the editor. Choose **Save bank** to store the selected bank on Talko. The editor asks before an example replaces an occupied slot.
+The editor comes with example phrases. A bank with saved phrases shows those when you connect. Use **Load examples** to bring the examples back into the editor.
 
 Click **Preview on Talko** to hear the full line, then **Save bank** to store your changes on the module. Each slot can hold up to 32 kana or pauses and 96 characters. Use **Read bank** to reload the saved slots.
-
-### Starter proverb slots
-
-These are the editor’s example drafts. Use **Save bank** to put them on the Talko.
-
-| Editor slot | Proverb | Romaji |
-| --- | --- | --- |
-| U1 / 01 | 七転び八起き | nana korobi ya oki |
-| U1 / 02 | 石の上にも三年 | ishi no ue ni mo san nen |
-| U1 / 03 | 継続は力なり | keizoku wa chikara nari |
-| U1 / 04 | 初心忘るべからず | shoshin wasureru bekarazu |
-| U1 / 05 | 一期一会 | ichigo ichie |
-| U1 / 06 | 猿も木から落ちる | saru mo ki kara ochiru |
-| U1 / 07 | 井の中の蛙大海を知らず | i no naka no kawazu taikai o shirazu |
-| U1 / 08 | 明日は明日の風が吹く | ashita wa ashita no kaze ga fuku |
-| U1 / 09 | 親しき仲にも礼儀あり | shitashiki naka ni mo reigi ari |
-| U1 / 10 | 花より団子 | hana yori dango |
-| U2 / 01 | 口は災いの元 | kuchi wa wazawai no moto |
 
 ## Choose a playback mode
 
