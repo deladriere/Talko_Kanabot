@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Talko 2 Kanabot · Romaji editor</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="editor.css">
+  <script defer src="kana.js"></script>
+  <script defer src="editor.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Talko 2 Kanabot</h1>
+        <p>Romaji editor</p>
+      </div>
+      <div class="connection">
+        <span id="connection" role="status">Disconnected</span>
+        <button id="connect" class="outline" type="button">Connect Talko</button>
+      </div>
+    </header>
+    <div class="toolbar">
+      <div class="banks" role="group" aria-label="User bank">
+        <svg id="bank-display" viewBox="0 0 52 86" role="img" aria-label="Editor bank U1">
+          <path d="M10 6H42 M45 10V39 M45 47V76 M42 80H10 M7 76V47 M7 39V10 M10 43H42" stroke="#382325" stroke-width="6"/>
+          <path id="bank-segments" stroke="#ff574e" stroke-width="6"/>
+        </svg>
+        <button type="button">U1</button>
+        <button type="button">U2</button>
+        <button type="button">U3</button>
+        <button type="button">U4</button>
+        <button type="button">U5</button>
+      </div>
+      <div class="actions">
+        <button id="examples" type="button">Load examples</button>
+        <button id="read" type="button" disabled>Read bank</button>
+        <button id="save" class="primary" type="button" disabled>Save bank</button>
+      </div>
+    </div>
+    <div class="workspace">
+      <ol id="slots" class="slots" aria-label="SOUND slots"></ol>
+      <section class="inspector" aria-labelledby="slot-heading">
+        <h2 id="slot-heading">U1 · Slot 01</h2>
+        <label for="romaji">Romaji</label>
+        <textarea id="romaji" maxlength="96" rows="3" spellcheck="false"
+          autocomplete="off" autocapitalize="off" placeholder="konnichiwa"
+          aria-describedby="hint kana"></textarea>
+        <p id="hint" class="hint">Type romaji or use the kana keyboard. Spaces separate individual sounds.</p>
+        <div class="kana">
+          <h3>Kana sequence</h3>
+          <p id="kana" aria-live="polite">—</p>
+          <p id="reading" class="reading" hidden></p>
+        </div>
+        <div id="proverb" class="proverb" hidden>
+          <p id="proverb-japanese" lang="ja"></p>
+          <p id="proverb-translation"></p>
+          <p id="proverb-meaning"></p>
+        </div>
+        <div class="actions">
+          <button id="preview" type="button" class="primary" disabled>Preview on Talko</button>
+          <button id="stop" type="button" disabled>Stop</button>
+          <button id="clear" type="button" disabled>Clear slot</button>
+        </div>
+        <p id="status" class="status" role="status">Connect your Talko to preview and save.</p>
+      </section>
+      <details class="keyboard" open>
+        <summary>Kana keyboard</summary>
+        <fieldset id="keyboard-controls">
+          <legend class="sr-only">Insert kana</legend>
+          <div class="keyboard-controls">
+            <div id="kana-groups" class="choices" role="group" aria-label="Kana sound group"></div>
+            <div class="choices" role="group" aria-label="Japanese script">
+              <button id="hiragana" type="button" aria-pressed="true">Hiragana</button>
+              <button id="katakana" type="button" aria-pressed="false">Katakana</button>
+            </div>
+          </div>
+          <div id="kana-keys" class="kana-rows"></div>
+          <button id="pause" class="pause" type="button">Insert pause</button>
+        </fieldset>
+      </details>
+    </div>
+  </main>
+</body>
+</html>
